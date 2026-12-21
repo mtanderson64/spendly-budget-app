@@ -1,0 +1,22 @@
+.currencyInput {
+  position: relative;
+}
+
+.currencySymbol {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.currencySymbol {
+  font-size: 2rem;
+  font-weight: inherit;
+  font-family: inherit;
+}
+
+.currencyInput input {
+  padding-left: 40px;
+}

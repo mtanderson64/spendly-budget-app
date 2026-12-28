@@ -2,7 +2,7 @@
   {
     "id": "12",
     "title": "Pizza night",
-    "amount": 41.21,
+    "amount": 41.2,
     "category": "Food",
     "date": "2026-10-14"
   },
@@ -71,7 +71,7 @@
   },
   {
     "id": "2",
-    "title": "Weekly Groceries",
+    "title": "Groceries",
     "amount": 92.4,
     "category": "Food",
     "date": "2026-09-04"
@@ -82,5 +82,12 @@
     "amount": 850,
     "category": "Bills",
     "date": "2026-09-01"
+  },
+  {
+    "id": "4a6fc8a8-d545-461c-bc9e-d5428ce85d54",
+    "title": "test",
+    "amount": 60,
+    "category": "Fun",
+    "date": "2026-10-21"
   }
 ]
